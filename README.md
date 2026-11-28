@@ -1,5 +1,5 @@
 # ProctorAI — AI-Based Online Exam Proctoring System
-## Identity Verification Module (Person 1)
+## Identity Verification Module 
 
 A production-ready identity verification system using **LangGraph**, **DeepFace (ArcFace)**, **FastAPI**, and **JWT authentication**.
 
